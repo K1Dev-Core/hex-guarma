@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ระบบวาปทาเวิล</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg">
+        <div class="character-section">
+            <div class="character-image">
+                <img src="./images/char.png" alt="Character" class="char-img">
+            </div>
+            <div class="speech-bubble">
+                <div class="speech-text">
+                    <p>"ยินดีต้อนรับสู่ทาเวิล สถานี!"</p>
+                    <p>"คุณสามารถเดินทางไปยังเมืองต่างๆ ได้อย่างรวดเร็ว"</p>
+                    <p>"เพียงแค่เลือกจุดหมายและจ่ายค่าธรรมเนียม"</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="teleport-container">
+            <div class="teleport-header">
+                <div class="th-title">ทาเวิล สถานี</div>
+                <div class="th-subtitle">เลือกจุดหมายปลายทางของคุณ</div>
+            </div>
+
+            <div class="teleport-main">
+                <div class="location-selection">
+                    <div class="ls-title">จุดหมายปลายทาง</div>
+                    <div class="location-list" id="locationList">
+                    </div>
+                </div>
+
+                <div class="selected-location" id="selectedLocation">
+                    <div class="sl-title">ข้อมูลการเดินทาง</div>
+                    <div class="sl-info">
+                        <div class="sl-name" id="selectedLocationName">-</div>
+                        <div class="sl-description" id="selectedLocationDesc">-</div>
+                        <div class="sl-price-container">
+                            <span class="sl-price-label">ค่าธรรมเนียม:</span>
+                            <span class="sl-price" id="selectedLocationPrice">-</span>
+                        </div>
+                    </div>
+                    <div class="teleport-btn-container">
+                        <img src="./images/IconClass_Scout.webp" alt="Teleport Icon" class="teleport-btn-icon">
+                        <button class="teleport-btn" id="teleportBtn" disabled>
+                            เดินทาง
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
